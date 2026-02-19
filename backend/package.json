@@ -1,0 +1,15 @@
+{
+  "name": "amtics-chatbot-backend",
+  "version": "1.0.0",
+  "description": "Backend server for AMTICS chatbot",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "node-fetch": "^3.3.2"
+  }
+}
